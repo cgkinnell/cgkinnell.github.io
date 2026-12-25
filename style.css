@@ -21,6 +21,7 @@ footer a,.back{display:inline-block;padding-block:10px}
 .read p{margin:0 0 1.05em}
 hr{width:7px;height:84px;border:0;margin:2.4em auto;background:linear-gradient(#e9542000,#e95420 45%,#e9542000);clip-path:path("M3.5 0C6 22 7 32 6.500 44C6 62 5 74 3.500 84C2 72 .5 58 .5 42C.5 28 2 14 3.500 0Z")}
 .coffee{display:inline-block;margin-top:18px;padding:11px 22px;border:1px solid var(--ink);text-decoration:none}.coffee:hover{background:var(--ink);color:var(--paper)}
+.about .for,.end .for{margin-top:10px;font-size:15px;color:var(--dim)}
 .like{display:block;margin:0 0 40px;padding:13px 26px;font:600 17px/1.2 Hanken,system-ui,sans-serif;color:var(--ink);background:var(--orange);border:1px solid var(--orange);border-radius:0;cursor:pointer}.like:hover{background:var(--ink);border-color:var(--ink);color:var(--paper)}.like:disabled{background:none;color:var(--ink);border-color:var(--line);cursor:default}.like:focus-visible{outline:2px solid var(--ink);outline-offset:5px}
 .end{border-top:1px solid var(--line);padding-block:32px 56px}
 .legal{padding-bottom:72px}.legal h2{font-size:22px;margin-top:38px}.legal p{margin:10px 0 0}
