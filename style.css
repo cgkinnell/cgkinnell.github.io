@@ -38,7 +38,7 @@ footer a,.back{display:inline-block;padding-block:10px}
 .page .wrap{max-width:720px;position:relative}
 .top{padding-block:20px clamp(36px,6vw,60px)}
 .top .back{font:italic 22px Fell,Georgia,serif}
-.top h1{font-size:clamp(58px,11vw,112px);letter-spacing:-.02em;margin-top:clamp(60px,10vw,120px)}
+.top h1{font-size:clamp(54px,11vw,112px);letter-spacing:-.02em;margin-top:clamp(60px,10vw,120px)}
 .top p{margin:16px 0 0;font:italic 22px/1.4 Fell,Georgia,serif}
 .read{font-size:21px;line-height:1.64;padding-bottom:64px}
 .read p{margin:0 0 1.05em}
