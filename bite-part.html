@@ -118,10 +118,14 @@ Then at the end of the jetty a car pulls up. Three girls in elegant but short dr
 <p>He does. My waiting is over. I swim down to the bottom of the bay. I look up and can see their skinny legs kicking in the light. I swim towards them, mouth open and teeth bared. I take his left leg before he even notices, and bite the fucker off.</p>
 <p>Brian’s leg tastes like fucking shit. No meat on it.</p>
 </article>
-<section class="wrap"><div class="end"><h2>Tell me what you thought</h2><p>Good, bad or what the hell was that: I want to know.<br><a href="mailto:cgkinnell@icloud.com">cgkinnell@icloud.com</a></p><a class="coffee" href="https://buymeacoffee.com/cgkinnell">Buy me a coffee</a><p><a class="back" href="index.html">Back to the stories</a></p></div></section></main></div>
+<section class="wrap"><div class="end"><button class="like" type="button" data-story="bite-part">That got me</button><h2>Tell me what you thought</h2><p>Good, bad or what the hell was that: I want to know.<br><a href="mailto:cgkinnell@icloud.com">cgkinnell@icloud.com</a></p><a class="coffee" href="https://buymeacoffee.com/cgkinnell">Buy me a coffee</a><p><a class="back" href="index.html">Back to the stories</a></p></div></section></main></div>
 <footer><div class="wrap"><span>© 2026 C. G. Kinnell</span><a href="index.html">All stories</a><a href="impressum.html">Impressum</a><span>Picture: Gustave Doré, from Dante’s <i>Inferno</i>, 1861</span></div></footer>
-<!-- View counter: replace YOURCODE with your GoatCounter code, then remove these comment marks.
-<script data-goatcounter="https://YOURCODE.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
--->
+<script>
+for (const b of document.querySelectorAll('.like')) b.addEventListener('click', () => {
+  b.textContent = 'Good.'; b.disabled = true;
+  window.goatcounter?.count?.({path: 'like-' + b.dataset.story, title: 'Like: ' + b.dataset.story, event: true});
+});
+</script>
+<script data-goatcounter="https://cgkinnell.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
