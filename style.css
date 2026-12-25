@@ -43,6 +43,7 @@ footer a,.back{display:inline-block;padding-block:10px}
 .read{font-size:21px;line-height:1.64;padding-bottom:64px}
 .read p{margin:0 0 1.05em}
 hr{width:7px;height:84px;border:0;margin:2.4em auto;background:linear-gradient(#e8e1d600,#e8e1d6 45%,#e8e1d600);clip-path:path("M3.5 0C6 22 7 32 6.500 44C6 62 5 74 3.500 84C2 72 .5 58 .5 42C.5 28 2 14 3.500 0Z")}
+.coffee{display:inline-block;margin-top:18px;padding:11px 22px;border:1px solid var(--bone);text-decoration:none}.coffee:hover{background:var(--bone);color:var(--black)}
 .end{border-top:1px solid var(--line);padding-block:32px 56px}
 .legal{padding-bottom:72px}
 .legal dt{font-weight:600;margin-top:18px}.legal dd{margin:0;border-bottom:1px solid var(--line);padding-bottom:4px;font-style:italic;color:var(--dim)}
