@@ -23,6 +23,8 @@ hr{width:7px;height:84px;border:0;margin:2.4em auto;background:linear-gradient(#
 .coffee{display:inline-block;margin-top:18px;padding:11px 22px;border:1px solid var(--ink);text-decoration:none}.coffee:hover{background:var(--blue)}
 .about .for,.end .for{margin-top:10px;font-size:15px;color:var(--dim)}
 .like{display:block;margin:0 0 40px;padding:13px 26px;font:600 17px/1.2 Hanken,system-ui,sans-serif;color:var(--ink);background:var(--orange);border:1px solid var(--orange);border-radius:0;cursor:pointer}.like:hover{background:var(--blue);border-color:var(--blue)}.like:disabled{background:none;color:var(--ink);border-color:var(--line);cursor:default}.like:focus-visible{outline:2px solid var(--ink);outline-offset:5px}
+.share{padding:11px 22px;margin-top:18px;font:inherit;color:var(--ink);background:var(--blue);border:1px solid var(--blue);border-radius:0;cursor:pointer}.share:hover{background:var(--orange);border-color:var(--orange)}.share:focus-visible{outline:2px solid var(--ink);outline-offset:5px}
+.about .pass{margin-top:36px}.end .pass{margin-bottom:40px}
 .end{border-top:1px solid var(--line);padding-block:32px 56px}
 .legal{padding-bottom:72px}.legal h2{font-size:22px;margin-top:38px}.legal p{margin:10px 0 0}
 .legal dt{font-weight:600;margin-top:18px}.legal dd{margin:0;border-bottom:1px solid var(--line);padding-bottom:4px;font-style:italic;color:var(--dim)}
