@@ -16,10 +16,10 @@
 .post{padding-bottom:56px}.post h2{font-size:clamp(30px,5vw,42px);margin-bottom:6px}.post time{color:var(--dim);font-size:15px;display:block;margin-bottom:20px}
 .post p{font-size:19px;line-height:1.65;margin:0 0 1em}
 .lists{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.lists section:nth-child(2){background:#f6a184}
-.lists section{padding:34px max(3vw,20px) 44px}.lists section:first-child{background:var(--orange)}.lists section:last-child{background:var(--blue)}
+.lists section{display:flex;flex-direction:column;padding:34px max(3vw,20px) 44px}.lists section:first-child{background:var(--orange)}.lists section:last-child{background:var(--blue)}
 .lists small{font-size:15px}.lists h2{font-size:clamp(32px,3vw,40px);margin:14px 0 18px}
-.lists ol{list-style:none;margin:0 0 22px;padding:0}.lists li{padding:9px 0;border-top:1px solid #2224;line-height:1.35}.lists li b{font-weight:600}.lists li span{display:block;font-size:15px}
-.lists a{display:inline-block;padding:11px 0;margin-right:28px}
+.lists ol{list-style:none;margin:0 0 auto;padding-bottom:26px!important;padding:0}.lists li{padding:9px 0;border-top:1px solid #2224;line-height:1.35}.lists li b{font-weight:600}.lists li span{display:block;font-size:15px}
+.lists .do{display:flex;flex-wrap:wrap;gap:10px;margin:0}.lists .do a{padding:11px 16px;border:1px solid var(--ink);text-decoration:none;font-weight:600;font-size:16px;line-height:1.3}.lists .read-it{background:var(--ink);color:#fff}.lists .do a:hover{background:var(--paper);color:var(--ink)}.music{padding-block:8px 28px}.music h2{font-size:clamp(30px,5vw,42px)}.music p{margin:8px 0 0}
 @media(max-width:760px){.lists{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
@@ -32,10 +32,11 @@
 <p>So we’re laughing at him. We carry on drinking. He’s sleeping. So, time to go, Mark slaps him on the face. He wakes up. Grabs his bag. Down to the toilet, comes back in completely different clean clothes. He had a fucking change of clothes in his bag, like he’d been planning it.”</p>
 </article><article class="wrap post"><h2>My composition</h2><time datetime="2026-12-26">26 December 2026</time>
 <p>If you take every story that has ever been written or every piece of music, you will find that everything was always written. It’s just the composition of the pieces that held them apart.</p><p>So this is my composition.</p></article></main></div>
-<div class="lists" id="playlists">
-<section><small>Playlist</small><h2>Bite Part</h2><ol><li><b>Main Title (Theme from Jaws)</b><span>John Williams</span></li><li><b>Misirlou</b><span>Dick Dale</span></li><li><b>Surf Nicaragua</b><span>Sacred Reich</span></li><li><b>Paranoid</b><span>Black Sabbath</span></li><li><b>Hungry Like the Wolf</b><span>Duran Duran</span></li></ol><a href="https://open.spotify.com/playlist/3IDj217knQZCswoEP8xcU7"><b>Listen on Spotify</b></a><a href="bite-part.html">Read the story</a></section>
-<section><small>Playlist</small><h2>Yam Yam Glu Glu</h2><ol><li><b>Ça plane pour moi</b><span>Plastic Bertrand</span></li><li><b>Waiting Room</b><span>Fugazi</span></li><li><b>Should I Stay or Should I Go</b><span>The Clash</span></li></ol><a href="https://open.spotify.com/playlist/1CQk0kWsghMbNQea6akGB4"><b>Listen on Spotify</b></a><a href="yam-yam.html">Read the story</a></section>
-<section><small>Playlist</small><h2>Perfect Day for Fishing</h2><ol><li><b>Perfect Day</b><span>Lou Reed</span></li><li><b>Svefn-g-englar</b><span>Sigur Rós</span></li><li><b>Under Ice</b><span>Kate Bush</span></li><li><b>Red Right Hand</b><span>Nick Cave &amp; The Bad Seeds</span></li></ol><a href="https://open.spotify.com/playlist/7bvyxayQbXJTQH64izVHHh"><b>Listen on Spotify</b></a><a href="perfect-day-for-fishing.html">Read the story</a></section>
+<div class="wrap music" id="playlists"><h2>Music for the stories</h2><p>A playlist for each one. Read the story, then put the songs on.</p></div>
+<div class="lists">
+<section><small>Songs to go with</small><h2>Bite Part</h2><ol><li><b>Main Title (Theme from Jaws)</b><span>John Williams</span></li><li><b>Misirlou</b><span>Dick Dale</span></li><li><b>Surf Nicaragua</b><span>Sacred Reich</span></li><li><b>Paranoid</b><span>Black Sabbath</span></li><li><b>Hungry Like the Wolf</b><span>Duran Duran</span></li></ol><p class="do"><a class="read-it" href="bite-part.html">Read the story</a><a class="hear-it" href="https://open.spotify.com/playlist/3IDj217knQZCswoEP8xcU7"><span aria-hidden="true">♫</span> Music on Spotify</a></p></section>
+<section><small>Songs to go with</small><h2>Yam Yam Glu Glu</h2><ol><li><b>Ça plane pour moi</b><span>Plastic Bertrand</span></li><li><b>Waiting Room</b><span>Fugazi</span></li><li><b>Should I Stay or Should I Go</b><span>The Clash</span></li></ol><p class="do"><a class="read-it" href="yam-yam.html">Read the story</a><a class="hear-it" href="https://open.spotify.com/playlist/1CQk0kWsghMbNQea6akGB4"><span aria-hidden="true">♫</span> Music on Spotify</a></p></section>
+<section><small>Songs to go with</small><h2>Perfect Day for Fishing</h2><ol><li><b>Perfect Day</b><span>Lou Reed</span></li><li><b>Svefn-g-englar</b><span>Sigur Rós</span></li><li><b>Under Ice</b><span>Kate Bush</span></li><li><b>Red Right Hand</b><span>Nick Cave &amp; The Bad Seeds</span></li></ol><p class="do"><a class="read-it" href="perfect-day-for-fishing.html">Read the story</a><a class="hear-it" href="https://open.spotify.com/playlist/7bvyxayQbXJTQH64izVHHh"><span aria-hidden="true">♫</span> Music on Spotify</a></p></section>
 </div>
 <footer><div class="wrap"><span>© 2026 C. G. Kinnell</span><a href="https://www.instagram.com/cgkinnell/">Instagram</a><a href="index.html">All stories</a><a href="blog.html">Hörstoff</a><a href="impressum.html">Impressum</a></div></footer>
 <script data-goatcounter="https://cgkinnell.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
