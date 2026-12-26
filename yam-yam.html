@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yam Yam by C. G. Kinnell</title>
+<meta name="description" content="A closed menu and a very thoughtful waiter. A very short story by C. G. Kinnell.">
+
+<meta property="og:title" content="Yam Yam by C. G. Kinnell">
+<meta property="og:description" content="A closed menu and a very thoughtful waiter. A very short story by C. G. Kinnell.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://cgkinnell.github.io/yam-yam.html">
+<meta property="og:image" content="https://cgkinnell.github.io/card-index.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css?v=yam1">
+</head>
+<body>
+<div class="page"><header class="wrap top"><nav class="tabs" aria-label="Pages"><a href="index.html">Stories</a><a href="blog.html">Hörstoff</a><a href="now.html">Reading and listening</a></nav><a class="back" href="index.html">C. G. Kinnell</a><h1>Yam Yam</h1><p>Black comedy, about a minute</p></header>
+<main><article class="wrap read">
+<p>We both like the place. French. Dark and a bit grim inside, better outside. Tables and benches in the side street, no cars, just people walking by to be looked at and slagged off.</p>
+<p>I had a burger there once and it was raw and cold, but it’s my girlfriend’s favourite place so I swallowed and kept my mouth shut.</p>
+<p>Weekday evening, quiet. One table full of guys, no girls. Beers and laughs, laughs and beers.</p>
+<p>A kid, spotty, skinny, about twelve, hands us the menu. He turns and goes to the other table and then inside.</p>
+<p>Steak and roast potatoes for me, fish for Melissa. Menu flat on the edge of the table. A sign.</p>
+<p>The kid’s back.<br>
+Guys’ table. More beers.<br>
+Back inside.</p>
+<p>Cigarette lit.<br>
+Another sign.<br>
+Nothing.</p>
+<p>The kid comes out with blankets and lays them on our bench. It’s getting nippy. He’s thoughtful. Back inside.</p>
+<p>Is this fucking guy for real, I ask Melissa, lighting the second cigarette.</p>
+<p>He’s next to me.<br>
+Ashtray. Really thoughtful.<br>
+Back inside.</p>
+<p>Cigarette finished.<br>
+Thirty-five minutes.<br>
+Hungry.</p>
+<p>He’s back. Pad and pen at the ready. Before he can speak I look at Melissa, then at him.</p>
+<p>I think we’re ready to order.</p>
+<p>Melissa nearly pisses herself. Me, poker face.</p>
+<p>I don’t get it, he says.</p>
+</article>
+<section class="wrap"><div class="end"><button class="like" type="button" data-story="yam-yam">That got me</button><div class="pass"><h2>Pass it on</h2><p>Know someone who’d like this? Send it to them. If they like it too, they can do the same.</p><button class="share" type="button" data-story="yam-yam" data-url="https://cgkinnell.github.io/yam-yam.html" data-title="Yam Yam by C. G. Kinnell">Send the link</button></div><h2>Tell me what you thought</h2><p>Good, bad or what the hell was that: I want to know.<br><a href="mailto:cgkinnell@icloud.com">cgkinnell@icloud.com</a></p><a class="coffee" href="https://buymeacoffee.com/cgkinnell">Buy me a coffee</a><p class="for">For coffee and pencils.</p><p><a class="back" href="index.html">Back to the stories</a></p></div></section></main></div>
+<footer><div class="wrap"><span>© 2026 C. G. Kinnell</span><a href="https://www.instagram.com/cgkinnell/">Instagram</a><a href="index.html">All stories</a><a href="blog.html">Hörstoff</a><a href="impressum.html">Impressum</a></div></footer>
+<script>
+for (const b of document.querySelectorAll('.like')) b.addEventListener('click', () => {
+  b.textContent = 'Good.'; b.disabled = true;
+  window.goatcounter?.count?.({path: 'like-' + b.dataset.story, title: 'Like: ' + b.dataset.story, event: true});
+});
+for (const b of document.querySelectorAll('.share')) b.addEventListener('click', async () => {
+  const {url, title, story} = b.dataset;
+  try {
+    if (navigator.share && matchMedia('(pointer:coarse)').matches) { await navigator.share({title, url}); b.textContent = 'Cheers.'; }
+    else { await navigator.clipboard.writeText(url); b.textContent = 'Link copied. Now paste it to someone.'; }
+  } catch (e) {
+    if (e.name === 'AbortError') return;
+    prompt('Copy this link:', url);
+  }
+  window.goatcounter?.count?.({path: 'share-' + story, title: 'Share: ' + story, event: true});
+});
+</script>
+<script data-goatcounter="https://cgkinnell.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
