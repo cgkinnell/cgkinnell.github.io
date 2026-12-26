@@ -49,3 +49,7 @@ hr{width:7px;height:84px;border:0;margin:2.4em auto;background:linear-gradient(#
 .top h1{font-size:clamp(46px,9.4vw,92px);letter-spacing:-.05em;margin-top:clamp(44px,8vw,96px)}
 .top p{margin:16px 0 0;font-size:16px}
 @media(max-width:760px){.about .wrap,.list{grid-template-columns:minmax(0,1fr)}.name h1{font-size:23.5vw}.shelf a{padding-left:max(5vw,20px)!important}.shelf small{margin-bottom:40px}}
+.tabs{display:flex;flex-wrap:wrap;gap:0 24px;font-size:16px;font-weight:600;color:#fff}
+.tabs a{padding:12px 0 7px;text-decoration:none;border-bottom:3px solid transparent}.tabs a:hover,.tabs a[aria-current]{border-color:var(--orange)}
+.tabs a:focus-visible{outline-color:#fff}
+.front .tabs{padding-top:12px}.top .tabs{margin-bottom:8px}
