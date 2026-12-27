@@ -65,3 +65,7 @@ hr{width:7px;height:84px;border:0;margin:2.4em auto;background:linear-gradient(#
 .shelf small{margin-bottom:28px}
 .top .cover{margin:28px 0 0;width:min(62vw,240px)}
 @media(min-width:761px){.has-cover{min-height:440px}.top .cover{position:absolute;right:max(5vw,20px);bottom:clamp(28px,4vw,44px);width:210px;margin:0}.has-cover h1,.has-cover h1+p{padding-right:240px}.has-cover h1{font-size:76px}}
+.read h2{font-size:28px;margin:2.2em 0 .8em}.read h2:first-child{margin-top:0}.read h2 span{color:var(--orange);margin-right:.2em}
+.lead.list{grid-template-columns:minmax(0,1fr)}.lead .shelf .in{background:var(--paper);display:block}.lead .shelf small{display:block}.lead .cup{display:flex}
+@media(min-width:761px){.lead .shelf .in{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 5vw;align-items:end}.lead .cover{margin:0}}
+.lead .shelf:first-child .in{padding-left:max(5vw,20px,calc(50vw - 620px + 5vw))}
