@@ -60,3 +60,6 @@ hr{width:7px;height:84px;border:0;margin:2.4em auto;background:linear-gradient(#
 .shelf:nth-child(3) .in{background:var(--blue);padding-left:max(5vw,20px,calc(50vw - 620px + 5vw))}
 .shelf:nth-child(4) .in{background:#cfa3ca}
 @media(min-width:761px){.list{grid-template-columns:1fr 1fr}.shelf h2{font-size:clamp(36px,4.6vw,66px)}}
+
+.cover{display:block;width:clamp(210px,24vw,320px);height:auto;margin:0 0 28px;box-shadow:0 10px 28px #0005}
+.shelf small{margin-bottom:28px}
